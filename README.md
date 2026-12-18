@@ -35,7 +35,6 @@ I build products end to end: Go and FastAPI backends, Flutter mobile apps and Re
 
 ### Backend & APIs
 - **[edu-social-backend](https://github.com/Ramsi97/edu-social-backend)**: Go backend for an education-focused social platform, with auth and chat, built on clean architecture and PostgreSQL.
-- **[telegram_bot_FAST_API](https://github.com/Ramsi97/telegram_bot_FAST_API)**: FastAPI webhook bot for Telegram that processes PDFs and generates images.
 - **[Task_management_API](https://github.com/Ramsi97/Task_management_API)**: task management REST API in Go and MongoDB.
 
 ### AI & NLP
