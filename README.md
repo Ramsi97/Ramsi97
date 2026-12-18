@@ -57,4 +57,5 @@ I build products end to end: Go and FastAPI backends, Flutter mobile apps and Re
 ## Connect
 
 [![Email](https://img.shields.io/badge/Email-ramadan2jemal%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ramadan2jemal@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Remedan_Jemal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/remedan-jemal-gemeda-35a691342/)
 [![GitHub](https://img.shields.io/github/followers/Ramsi97?label=Follow&style=flat-square&logo=github)](https://github.com/Ramsi97)
