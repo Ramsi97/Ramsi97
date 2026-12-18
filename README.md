@@ -1,100 +1,60 @@
-<h1 align="center">Hi 👋, I'm Remedan Jemal</h1>
-<h3 align="center">Full-Stack Software Engineer | Flutter & Go Expert | API Architect</h3>
+# Hi, I'm Remedan 👋
 
-<p align="center">
-  <a href="https://github.com/ramsi97">
-    <img src="https://komarev.com/ghpvc/?username=ramsi97&label=Profile%20views&color=0e75b6&style=flat-square" alt="ramsi97" />
-  </a>
-  <a href="https://github.com/ramsi97?tab=followers">
-    <img src="https://img.shields.io/github/followers/ramsi97?label=Followers&style=flat-square&color=0e75b6" alt="followers-count">
-  </a>
-  <a href="https://linkedin.com/in/your-linkedin-id">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
-  </a>
-</p>
+Full-stack software engineer · Competitive programmer · Go · Python · Flutter · React · Node.js
 
----
+I build products end to end: Go and FastAPI backends, Flutter mobile apps and React/Next.js web clients. Lately I've also been working on NLP for Ethiopian languages.
 
-### 📖 About Me
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-I am a versatile **Full-Stack Developer** specializing in building scalable distributed systems and high-performance mobile applications. My current focus is crafting robust backend architectures using **Go** and **FastAPI**, while delivering seamless user experiences with **React** and **Flutter**.
+## Start Here
 
-- 🔭 **Current Focus**: Architecting microservices with **Go (Gin/Fiber)** and **FastAPI**.
-- 🎨 **Frontend Mastery**: Creating responsive, utility-first designs with **Tailwind CSS** and **React**.
-- 📱 **Mobile Expert**: 3+ years of experience in **Flutter** & **Dart** ecosystem.
-- ⚙️ **DevOps & DBs**: Working with **PostgreSQL**, **Redis**, and **Docker** for containerized environments.
-- 🧠 **Problem Solver**: 500+ challenges solved across LeetCode & HackerRank.
+- ⏱️ **[Flowra](https://github.com/Ramsi97/flowra-web)**: a time-management and focus app with AI-assisted scheduling. Go API, Next.js web client and a Flutter app that blocks distracting apps on Android during focus time.
+- ♞ **[VoiceChess](https://github.com/Ramsi97/VoiceChess-web)**: play chess by voice. Live games, bots, opening drills and daily puzzles.
+- 🏥 **[Dr. Kedir Medium Clinic](https://github.com/Ramsi97/Dr.-Kedir-meduim-clinic)**: offline-first clinic management desktop app covering patients, triage, lab, pharmacy and billing, with an encrypted database and automatic backups.
+- 🎙️ **[Afaan Oromoo ASR & Summarizer](https://github.com/BemnetMussa/afaan-oromoo-asr-summarizer)**: speech-to-text (Whisper + LoRA) and bulleted summaries (mBART) for Afaan Oromoo radio broadcasts. I contributed the BBC news scraper.
+- 📌 **[YouTube Pinner](https://github.com/Ramsi97/youtube-pinner)**: Chrome extension that pins videos to the top of your YouTube home page.
 
----
+## Projects
 
-### 🛠️ Technical Ecosystem
+### Full-Stack Products
+- **[flowra-web](https://github.com/Ramsi97/flowra-web)** / **[flowra-mobile](https://github.com/Ramsi97/flowra-mobile)**: Flowra's Next.js web client and Flutter app. The backend is Go (Gin, MongoDB, JWT, Gemini).
+- **[VoiceChess-web](https://github.com/Ramsi97/VoiceChess-web)** / **[VoiceChess-backend](https://github.com/Ramsi97/VoiceChess-backend)**: VoiceChess frontend (TypeScript) and backend API.
+- **[Chapp](https://github.com/Ramsi97/Chapp)**: Flutter chat app with a self-hosted FastAPI + MongoDB backend. Direct and group chats, voice and media messages, realtime updates over WebSocket.
+- **[Furnova-web](https://github.com/Ramsi97/Furnova-web)** / **[Furnova-backend](https://github.com/Ramsi97/Furnova-backend)**: storefront for a furniture shop, plus an admin panel where the owner edits the site without touching code.
+- **[Alpha](https://github.com/Ramsi97/Alpha)**: Telegram Mini App with ad-free HTML5 mini games that report scores to the app ([live](https://alpha-umber-eta.vercel.app)).
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌐 Frontend & Mobile</h4>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ Backend & Infrastructure</h4>
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-    </td>
-  </tr>
-</table>
+### Backend & APIs
+- **[edu-social-backend](https://github.com/Ramsi97/edu-social-backend)**: Go backend for an education-focused social platform, with auth and chat, built on clean architecture and PostgreSQL.
+- **[telegram_bot_FAST_API](https://github.com/Ramsi97/telegram_bot_FAST_API)**: FastAPI webhook bot for Telegram that processes PDFs and generates images.
+- **[Task_management_API](https://github.com/Ramsi97/Task_management_API)**: task management REST API in Go and MongoDB.
 
----
+### AI & NLP
+- **[afaan-oromoo-asr-summarizer](https://github.com/BemnetMussa/afaan-oromoo-asr-summarizer)**: Afaan Oromoo speech recognition and summarization (contributor).
+- **[RAG-Course](https://github.com/Ramsi97/RAG-Course)**: keyword search and retrieval-augmented generation, built from scratch in Python.
 
-### 📊 Engineering Metrics
+### Tools
+- **[youtube-pinner](https://github.com/Ramsi97/youtube-pinner)**: Chrome extension for pinning YouTube videos.
+- **[Leetcode-problem](https://github.com/Ramsi97/Leetcode-problem)** / **[Data-structure-and-algorithm](https://github.com/Ramsi97/Data-structure-and-algorithm)**: my algorithm practice.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramsi97&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramsi97&theme=radical&hide_border=true" width="48%" />
-</p>
+*More projects coming soon.*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramsi97&layout=compact&theme=radical&hide_border=true&langs_count=8" />
-</p>
+## What I'm Doing
 
----
+- **Shipping Flowra**: a Go backend serving both web and mobile clients.
+- **NLP for Ethiopian languages**: speech recognition, summarization and data collection for Afaan Oromoo.
+- **Competitive programming**: regular algorithms practice on LeetCode, tracked in [Leetcode-problem](https://github.com/Ramsi97/Leetcode-problem).
 
-### 🏆 Competitive Programming & Skills
+## Connect
 
-<p align="center">
-  <a href="https://leetcode.com/ramsii">
-    <img src="https://img.shields.io/badge/LeetCode-Solving_Daily-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/ramadan2jemal">
-    <img src="https://img.shields.io/badge/HackerRank-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ramsi97&theme=radical&no-frame=true&row=1&column=6" alt="ramsi97's trophies" />
-</p>
-
----
-
-### 📈 Activity Overview
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramsi97&theme=react-dark&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <a href="mailto:ramadan2jemal@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/your-linkedin-id">
-    <img src="https://img.shields.io/badge/Network-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">🚀 <i>Constantly evolving, one commit at a time.</i></p>
+[![Email](https://img.shields.io/badge/Email-ramadan2jemal%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ramadan2jemal@gmail.com)
+[![GitHub](https://img.shields.io/github/followers/Ramsi97?label=Follow&style=flat-square&logo=github)](https://github.com/Ramsi97)
